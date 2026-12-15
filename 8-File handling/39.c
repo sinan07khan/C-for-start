@@ -5,11 +5,11 @@ int main()
     FILE *fp;
     char buffer[100];
 
-    
+    // Open the file for reading
     fp = fopen("output.txt", "r");
 
     if (fp == NULL) {
-        printf("ফাইল খুঁজে পাওয়া যায়নি!\n");
+        printf("file not found\n");
         exit(1);
     }
    
