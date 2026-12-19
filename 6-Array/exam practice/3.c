@@ -55,6 +55,11 @@ for (int i = 0; i < n; i++) {
     printf("Negative = %d\n", neg);
     printf("Zero = %d\n", zero);
 
+    printf("Reverse array:\n");
+for(int i = n - 1; i >= 0; i--)
+    {
+        printf("%d ", arr[i]);
+    }
 
     return 0;
 }
