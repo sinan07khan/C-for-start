@@ -1,0 +1,24 @@
+#include <stdio.h>
+int main ()
+{
+    int n , fibo[100] , i ;
+    printf("Enter the number of terms : ");
+    scanf("%d", &n);
+
+    fibo[0] = 0;
+    fibo[1] = 1;
+
+    for (i = 2; i < n; i++)
+    {
+        fibo[i] = fibo[i - 1] + fibo[i - 2];
+    }
+
+    printf("Fibonacci series : ");
+    for (i = 0; i < n; i++)
+    {
+        printf("%d ", fibo[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
